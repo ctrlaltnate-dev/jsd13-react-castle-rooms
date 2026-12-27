@@ -20,6 +20,8 @@ export default function Outside() {
   const rescueTeam = [...starterPokemon, ...rescuePokemon];
   const hasHelpSignal = answer.toLowerCase().includes("help");
 
+  
+
   useEffect(() => {
     async function fetchPokemon() {
     const randomId = Math.floor(Math.random() * 1025) + 1;

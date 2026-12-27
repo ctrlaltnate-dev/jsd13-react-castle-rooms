@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Added during GitHub migration
+.env
+.env.*
+!.env.example
+node_modules/
